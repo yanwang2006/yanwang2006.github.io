@@ -32,7 +32,11 @@
     "id": "person-1",
     "status": "alumni",
     "featured": false,
-    "graduation": "May 2026"
+    "graduation": "May 2026",
+    "degree": "Ph.D.",
+    "graduation_year": "2026",
+    "thesis_title": "Characterizing multiscale phonon thermal transport via atomistic simulations",
+    "thesis_url": "https://archive.library.unr.edu/public/repositories/3/archival_objects/463219"
   },
   {
     "name": "Milad Mozarfarifard",
@@ -58,7 +62,11 @@
     "id": "person-3",
     "status": "alumni",
     "featured": false,
-    "graduation": "August 2026"
+    "graduation": "August 2026",
+    "degree": "Ph.D.",
+    "graduation_year": "2026",
+    "thesis_title": "Spectral Phonon Thermal Transport in Nanostructures: Atomistic Investigation and Design of Interfaces",
+    "thesis_url": ""
   },
   {
     "name": "Milad Nasiri",
@@ -72,9 +80,9 @@
   },
   {
     "name": "John Crosby",
-    "role": "Master’s Student",
+    "role": "Ph.D. Student",
     "image": "images/team/john.jpg",
-    "bio": "Mr. John Crosby is currently a master's student in our group. He joined our group as an undergraduate researcher in Spring 2023. He aims to explore thermal conductivity in multilayer graphene and graphite to improve thermal management for instruments used in NASA’s space missions. After completing his undergraduate degree, John hopes to pursue a graduate degree in mechanical engineering. In his free time, he enjoys hiking, swimming, and weightlifting.",
+    "bio": "Mr. John Crosby is currently a Ph.D. student in our group. He joined our group as an undergraduate researcher in Spring 2023. He aims to explore thermal conductivity in multilayer graphene and graphite to improve thermal management for instruments used in NASA’s space missions. In his free time, he enjoys hiking, swimming, and weightlifting.",
     "links": [],
     "id": "person-5",
     "status": "current",
@@ -82,9 +90,9 @@
   },
   {
     "name": "Evan Doe",
-    "role": "Undergrad Researcher",
+    "role": "Master’s Student",
     "image": "images/team/evan.jpg",
-    "bio": "Mr. Evan Wallace Doe is a senior undergraduate researcher who joined our team in the spring of 2024. He is currently working towards his undergraduate degree in mechanical engineering. He is working on exploring thermal transport in metamaterials with the support of the Nevada NASA Space Grant Consortium Undergraduate Scholarship. Evan Wallace has plans to pursue a graduate degree in mechanical engineering after completing his undergraduate studies. In his leisure time, he enjoys activities such as mountain biking, snowboard mountaineering, camping, and traveling.",
+    "bio": "Mr. Evan Wallace Doe is a master’s student in mechanical engineering who joined our team as an undergraduate researcher in spring 2024. His research explores thermal transport in metamaterials. His undergraduate research was supported by the Nevada NASA Space Grant Consortium Undergraduate Scholarship. In his leisure time, he enjoys mountain biking, snowboard mountaineering, camping, and traveling.",
     "links": [],
     "id": "person-6",
     "status": "current",
@@ -110,5 +118,32 @@
     "image_position": "right center",
     "bio": "I am currently a sophomore pursuing a bachelor’s degree in Chemical Engineering at the University of Nevada, Reno.\n\nAs a PREP awardee, I was introduced to computational science through research opportunities involving Non-Equilibrium Molecular Dynamics (NEMD) simulations under Dr. Wang, where I developed an interest in studying the thermal properties of materials and their potential technological applications. Additionally, I conduct undergraduate research under Dr. Floris van Breugel, studying fruit fly trajectories and their potential applications to autonomous systems.\n\nMy academic and research experiences have strengthened my interest in computational modeling, materials science, and sustainable technologies. Ultimately, I aspire to apply my chemical engineering background to advancements in space exploration, with the long-term goal of contributing to research and technological development at NASA.",
     "links": []
+  },
+  {
+    "id": "person-9",
+    "name": "Tengfei Ma",
+    "status": "alumni",
+    "degree": "Ph.D.",
+    "graduation_year": "2022",
+    "thesis_title": "Understand Lattice Thermal Transport in Hierarchical Structures",
+    "thesis_url": "https://archive.library.unr.edu/public/repositories/3/archival_objects/463211"
+  },
+  {
+    "id": "person-10",
+    "name": "Pranay Chakraborty",
+    "status": "alumni",
+    "degree": "Ph.D.",
+    "graduation_year": "2021",
+    "thesis_title": "Understanding Coherent and Incoherent Phonon Transport in Superlattices Towards Minimized Lattice Thermal Conductivity",
+    "thesis_url": "https://archive.library.unr.edu/public/repositories/3/archival_objects/463146"
+  },
+  {
+    "id": "person-11",
+    "name": "Connor Rock",
+    "status": "alumni",
+    "degree": "M.S.",
+    "graduation_year": "2019",
+    "thesis_title": "Microstructure Nanocomposites for Thermoelectrics",
+    "thesis_url": "https://archive.library.unr.edu/public/repositories/3/archival_objects/463253"
   }
 ]

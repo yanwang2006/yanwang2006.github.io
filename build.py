@@ -18,7 +18,7 @@ def page(name,title,content):
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title)} | Nano Thermal Mechanical Engineering Laboratory</title>
 <meta name="description" content="{e(title)} — Yan Wang’s research group at the University of Nevada, Reno. Thermal transport, advanced manufacturing, and energy materials.">
-<meta name="theme-color" content="#003366"><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/site.css?v=logo-square-20261018"><script src="assets/site.js" defer></script><noscript><style>@media(max-width:760px){{.header-inner{{flex-wrap:wrap;padding-block:15px}}nav{{display:flex;position:static;flex-wrap:wrap;gap:12px;width:100%;padding:0;box-shadow:none;border:0}}nav a{{padding:8px 0}}nav a[aria-current]:after{{bottom:0}}.menu-toggle{{display:none}}}}</style></noscript></head>
+<meta name="theme-color" content="#003366"><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/site.css?v=alumni-20261207"><script src="assets/site.js" defer></script><noscript><style>@media(max-width:760px){{.header-inner{{flex-wrap:wrap;padding-block:15px}}nav{{display:flex;position:static;flex-wrap:wrap;gap:12px;width:100%;padding:0;box-shadow:none;border:0}}nav a{{padding:8px 0}}nav a[aria-current]:after{{bottom:0}}.menu-toggle{{display:none}}}}</style></noscript></head>
 <body class="page-{name}"><a class="skip" href="#main">Skip to content</a>
 <div class="university"><div class="container"><span>UNIVERSITY OF NEVADA, RENO</span><span>Mechanical Engineering</span></div></div>
 <header class="header"><div class="container header-inner"><a class="brand" href="index.html"><img class="brand-logo" src="images/wang_logo_white.svg" alt="" width="56" height="56"><span>WANG RESEARCH GROUP<small>Nano Thermal Mechanical Engineering Laboratory</small></span></a><button class="menu-toggle" aria-expanded="false" aria-controls="navigation">Menu <span aria-hidden="true">☰</span></button><nav id="navigation" aria-label="Main navigation">{navigation}</nav></div></header>
@@ -49,7 +49,12 @@ people+=''.join(person_card(p) for p in team[1:] if p.get('status','current')!='
 people+='</div></section>'
 alumni=[p for p in team if p.get('status')=='alumni']
 if alumni:
- people+='<section id="alumni" class="team-section section container">'+heading('Our graduates','Alumni.')+'<div class="team-grid">'+''.join(person_card(p) for p in alumni)+'</div></section>'
+ people+='<section id="alumni" class="team-section section container">'+heading('Our graduates','Alumni.')+'<div class="alumni-table-wrap" role="region" aria-label="Alumni degrees and dissertations" tabindex="0"><table class="alumni-table"><caption>Graduate alumni · Mechanical Engineering</caption><thead><tr><th scope="col">Name</th><th scope="col">Degree</th><th scope="col">Graduation year</th><th scope="col">Thesis / dissertation</th></tr></thead><tbody>'
+ for p in alumni:
+  title=e(p.get('thesis_title') or 'Title pending confirmation')
+  if p.get('thesis_url'): title=f'<a href="{e(p["thesis_url"],quote=True)}">{title} <span aria-hidden="true">↗</span></a>'
+  people+=f'<tr id="{p["id"]}"><th scope="row">{e(p["name"])}</th><td>{e(p["degree"])}</td><td>{e(p["graduation_year"])}</td><td>{title}</td></tr>'
+ people+='</tbody></table></div></section>'
 page('team','Team',people)
 res=intro('Our research','From atoms to applications.','Thermal transport, light–matter interactions, and materials design—connected through theory and computation.')
 res+='<div class="container research-layout section"><aside class="topic-nav"><p class="eyebrow">Explore the research</p>'+''.join(f'<a href="#{r["id"]}"><span>0{i+1}</span> {e(r["title"].split(":")[0])}</a>' for i,r in enumerate(research))+'</aside><div>'
@@ -59,7 +64,7 @@ for i,r in enumerate(research):
 res+='</div></div>';page('research','Research',res)
 categories=list(dict.fromkeys((p['category_id'],p['category']) for p in pubs));years=sorted(set(p['year'] for p in pubs),reverse=True)
 publication=intro('Publications & scholarly activity','Ideas, shared.','Explore journal articles, conference contributions, research tools, and presentations from our group.')
-publication+='''<section class="section container publication-section"><div class="scholar-note"><p>Publication list checked against Google Scholar on October 16, 2026. Preprints, books, and related coverage are listed separately.</p><a class="text-link" href="https://scholar.google.com/citations?user=AMlEppAAAAAJ&amp;hl=en">Google Scholar profile ↗</a></div><div class="filters" hidden><div class="search-field"><label for="search">Search the research record</label><input id="search" type="search" placeholder="Search author, title, journal, or keyword…"></div><div><label for="category">Type</label><select id="category"><option value="">All types</option>'''+''.join(f'<option value="{c}">{e(t)}</option>' for c,t in categories)+'''</select></div><div><label for="year">Year</label><select id="year"><option value="">All years</option>'''+''.join(f'<option>{y}</option>' for y in years)+'''</select></div><button id="reset" class="reset">Clear filters</button></div><p id="result-count" class="result-count" role="status" aria-live="polite">'''+str(len(pubs))+''' records</p><div class="publication-layout"><aside class="publication-nav"><p class="eyebrow">Browse by type</p>'''+''.join(f'<a href="#{c}">{e(t)} <span>{sum(p["category_id"]==c for p in pubs)}</span></a>' for c,t in categories)+'''</aside><div class="records">'''
+publication+='''<section class="section container publication-section"><div class="scholar-note"><p>Recent journal publications updated from Google Scholar on December 7, 2026. Books and related coverage are listed separately.</p><a class="text-link" href="https://scholar.google.com/citations?user=AMlEppAAAAAJ&amp;hl=en">Google Scholar profile ↗</a></div><div class="filters" hidden><div class="search-field"><label for="search">Search the research record</label><input id="search" type="search" placeholder="Search author, title, journal, or keyword…"></div><div><label for="category">Type</label><select id="category"><option value="">All types</option>'''+''.join(f'<option value="{c}">{e(t)}</option>' for c,t in categories)+'''</select></div><div><label for="year">Year</label><select id="year"><option value="">All years</option>'''+''.join(f'<option>{y}</option>' for y in years)+'''</select></div><button id="reset" class="reset">Clear filters</button></div><p id="result-count" class="result-count" role="status" aria-live="polite">'''+str(len(pubs))+''' records</p><div class="publication-layout"><aside class="publication-nav"><p class="eyebrow">Browse by type</p>'''+''.join(f'<a href="#{c}">{e(t)} <span>{sum(p["category_id"]==c for p in pubs)}</span></a>' for c,t in categories)+'''</aside><div class="records">'''
 for c,t in categories:
  publication+=f'<section class="record-group" id="{c}"><h2>{e(t)}</h2><ol class="record-list">'
  for i,p in enumerate(pubs):
@@ -78,3 +83,4 @@ for i,item in enumerate(education):
  ed+='</div></article>'
 ed+='</section>';page('education','Education',ed)
 print('Built 5 pages from content files.')
+

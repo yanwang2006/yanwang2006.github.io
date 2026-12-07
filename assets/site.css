@@ -5,3 +5,17 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}@media print{.header,.university,footer,.filters,.publication-nav,.topic-nav,.menu-toggle{display:none}body{color:#000}.container{width:100%}.section{padding:20px 0}.page-intro{padding:20px 0}.publication-layout,.research-layout{display:block}.record{break-inside:avoid}.hero{min-height:0}.hero-inner{padding:30px}.hero-image,.hero-shade{display:none}.hero{color:#000;background:white}}
 
 .scholar-note{display:flex;justify-content:space-between;gap:30px;align-items:center;margin-bottom:28px;border-bottom:1px solid var(--line);padding-bottom:25px}.scholar-note p{font-size:13px;color:var(--muted);margin:0;max-width:650px}.scholar-note a{flex-shrink:0}.record .record-source{display:inline-block;font-size:11px;margin-top:12px;color:var(--muted)}.record .record-note{font-size:12px;color:var(--muted);margin-top:12px}#alumni{border-top:1px solid var(--line);padding-top:55px}#alumni .person>img{filter:saturate(.7)}@media(max-width:760px){.scholar-note{flex-direction:column;align-items:start;gap:15px}}
+
+
+/* Graduate alumni: add entries in content/team.json. */
+.alumni-table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:8px;background:#fff}
+.alumni-table{width:100%;border-collapse:collapse;text-align:left;font-size:16px;line-height:1.6}
+.alumni-table caption{text-align:left;padding:20px 24px;font-weight:600;color:#003366;background:#edf1f5}
+.alumni-table th,.alumni-table td{padding:20px 24px;vertical-align:top;border-bottom:1px solid #dbe1e8}
+.alumni-table thead{background:#003366;color:#fff}
+.alumni-table tbody th{min-width:170px;font-weight:600;color:#003366}
+.alumni-table td:nth-child(2),.alumni-table td:nth-child(3){white-space:nowrap}
+.alumni-table a{text-underline-offset:4px}
+.alumni-table tr:last-child>*{border-bottom:0}
+.alumni-table tbody tr:nth-child(even){background:#f6f8fa}
+@media(max-width:760px){.alumni-table th,.alumni-table td{padding:16px}.alumni-table td:last-child{min-width:260px}}

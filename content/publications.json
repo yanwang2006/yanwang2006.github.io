@@ -1,12 +1,80 @@
 [
   {
+    "id": "publication-177",
+    "title": "A review of solid-state thermal transport processes during laser manufacturing",
+    "year": "2027",
+    "category": "Journal Papers",
+    "category_id": "journal-papers",
+    "scholar_checked": "2026-12-07",
+    "citation_html": "<p>Milad Mozafarifard, Mehrab Lotfpour, Haoran Cui, Theodore Maranets, Xi Huang, Aofei Mao, Milad Nasiri, Yifei Jin, Lei Cao, Yongfeng Lu, Yan Wang. “A review of solid-state thermal transport processes during laser manufacturing.” <em>Applied Thermal Engineering</em> 313, 134261. 2027. <a href=\"https://doi.org/10.1016/j.applthermaleng.2026.134261\">View publication ↗</a></p>",
+    "featured": true,
+    "added_from_scholar": "2026-12-07"
+  },
+  {
+    "id": "publication-166",
+    "category": "Journal Papers",
+    "category_id": "journal-papers",
+    "year": "2026",
+    "title": "Fundamental concepts of thermal phonon coherence",
+    "citation_html": "<p>Theodore Maranets, Haoran Cui, Milad Nasiri, Evan Doe, Yan Wang. “Fundamental concepts of thermal phonon coherence.” <em>Materials Today Physics</em> 102321. 2026. <a href=\"https://doi.org/10.1016/j.mtphys.2026.102321\">View publication ↗</a> <a href=\"https://arxiv.org/abs/2609.36270\">Read preprint ↗</a></p>",
+    "added_from_scholar": "2026-10-16",
+    "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AMlEppAAAAAJ&pagesize=100&citation_for_view=AMlEppAAAAAJ:raTqNPD5sRQC",
+    "scholar_title": "Fundamental concepts of thermal phonon coherence",
+    "scholar_checked": "2026-12-07",
+    "featured": true
+  },
+  {
+    "id": "publication-178",
+    "title": "Competing intraflake and interflake effects of functionalization on thermal transport in graphene aerogels",
+    "year": "2026",
+    "category": "Journal Papers",
+    "category_id": "journal-papers",
+    "scholar_checked": "2026-12-07",
+    "citation_html": "<p>John Crosby, Theodore Maranets, Haoran Cui, Yan Wang. “Competing intraflake and interflake effects of functionalization on thermal transport in graphene aerogels.” <em>Carbon</em> 122326. 2026. <a href=\"https://doi.org/10.1016/j.carbon.2026.122326\">View publication ↗</a></p>",
+    "featured": true,
+    "added_from_scholar": "2026-12-07"
+  },
+  {
+    "id": "publication-179",
+    "title": "Abnormal Increase in Thermal Diffusivity of Lignin-Based Carbon Fibers during Vacuum Exposure",
+    "year": "2026",
+    "category": "Journal Papers",
+    "category_id": "journal-papers",
+    "scholar_checked": "2026-12-07",
+    "citation_html": "<p>Jianchi Huang, Pengyu Hu, Haoran Cui, Amin Karamati, Theodore Maranets, Xingyu Wang, Xiuxia Zhang, Wangda Qu, Yan Wang, Xinwei Wang. “Abnormal Increase in Thermal Diffusivity of Lignin-Based Carbon Fibers during Vacuum Exposure.” <em>The Journal of Physical Chemistry C</em> 130 (46), 16337–16350. 2026. <a href=\"https://pubs.acs.org/jpccck/article/130/46/16337/5465659\">View publication ↗</a></p>",
+    "added_from_scholar": "2026-12-07"
+  },
+  {
+    "id": "publication-171",
+    "category": "Journal Papers",
+    "category_id": "journal-papers",
+    "year": "2026",
+    "title": "Analyzing coherent phonon mode conversion in gradient multilayers with atomistic wave-packet simulations",
+    "citation_html": "<p>Evan Wallace Doe, Theodore Maranets, Yan Wang. “Analyzing coherent phonon mode conversion in gradient multilayers with atomistic wave-packet simulations.” <em>Journal of Physics: Condensed Matter</em>. 2026. <a href=\"https://iopscience.iop.org/article/10.1088/1361-648X/aebd30\">View publication ↗</a> <a href=\"https://arxiv.org/abs/2603.13572\">Read preprint ↗</a></p>",
+    "added_from_scholar": "2026-10-16",
+    "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AMlEppAAAAAJ&pagesize=100&citation_for_view=AMlEppAAAAAJ:VN7nJs4JPk0C",
+    "scholar_title": "Analyzing coherent phonon mode-conversion in gradient superlattices with atomistic wave-packet simulations",
+    "scholar_checked": "2026-12-07"
+  },
+  {
+    "id": "publication-160",
+    "category": "Journal Papers",
+    "category_id": "journal-papers",
+    "year": "2026",
+    "title": "Stacking-engineered thermal transport and phonon filtering in rhenium disulfide",
+    "citation_html": "<p>Yongjian Zhou, Haoran Cui, Zefang Ye, Jung-Fu Lin, Yan Wang, Yaguo Wang. “Stacking-engineered thermal transport and phonon filtering in rhenium disulfide.” <em>Applied Physics Letters</em> 129 (8), 082107. 2026. <a href=\"https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=AMlEppAAAAAJ&amp;pagesize=100&amp;citation_for_view=AMlEppAAAAAJ:ziOE8S1-AIUC\">Google Scholar record ↗</a> <a href=\"https://arxiv.org/abs/2602.15002\">Read preprint ↗</a></p>",
+    "added_from_scholar": "2026-10-16",
+    "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AMlEppAAAAAJ&pagesize=100&citation_for_view=AMlEppAAAAAJ:ziOE8S1-AIUC",
+    "scholar_title": "Stacking-Engineered Thermal Transport and Phonon Filtering in Rhenium Disulfide",
+    "scholar_checked": "2026-12-07"
+  },
+  {
     "category": "Journal Papers",
     "category_id": "journal-papers",
     "year": "2026",
     "citation_html": "\n            <p>Ryan Coulter, Haoran Cui, Fazlay Rubbi, Lily Raymond, Yiliang Liao*, Yan Wang*, Yifei Jin*, “Energy Field-Assisted Additive Manufacturing of Engineering Thermoplastics,” Advanced Engineering Materials 2026, 0, e202502252.</p>\n            \n        ",
     "id": "publication-001",
     "title": "Energy Field-Assisted Additive Manufacturing of Engineering Thermoplastics",
-    "featured": true,
     "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AMlEppAAAAAJ&pagesize=100&citation_for_view=AMlEppAAAAAJ:FiDNX6EVdGUC",
     "scholar_title": "Energy Field‐Assisted Additive Manufacturing of Engineering Thermoplastics",
     "scholar_checked": "2026-10-16"
@@ -18,7 +86,6 @@
     "citation_html": "\n            <p>(Invited Review; Feature Article) Cui, Haoran, Theodore Maranets, Yan Wang*, Yifei Jin*, and Lei Cao*. &quot;Lattice Thermal Transport in Polymers: Atomistic Insights, Modeling Advances, and Design Perspectives.&quot; Crystals 16, no. 4 (2026): 242.</p>\n            \n        ",
     "id": "publication-002",
     "title": "Lattice Thermal Transport in Polymers: Atomistic Insights, Modeling Advances, and Design Perspectives",
-    "featured": true,
     "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AMlEppAAAAAJ&pagesize=100&citation_for_view=AMlEppAAAAAJ:HhcuHIWmDEUC",
     "scholar_title": "Lattice Thermal Transport in Polymers: Atomistic Insights, Modeling Advances, and Design Perspectives",
     "scholar_checked": "2026-10-16"
@@ -30,7 +97,6 @@
     "citation_html": "\n            <p>Nasiri, Milad, Haoran Cui, Pranay Chakraborty, and Yan Wang*. &quot;Deep-neural-network molecular dynamics investigation of heat convection of water in graphene oxide nanochannel.&quot; International Communications in Heat and Mass Transfer 172 (2026): 110267.</p>\n            \n        ",
     "id": "publication-003",
     "title": "Deep-neural-network molecular dynamics investigation of heat convection of water in graphene oxide nanochannel",
-    "featured": true,
     "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AMlEppAAAAAJ&pagesize=100&citation_for_view=AMlEppAAAAAJ:uVUOdF_882EC",
     "scholar_title": "Deep-neural-network molecular dynamics investigation of heat convection of water in graphene oxide nanochannel",
     "scholar_checked": "2026-10-16"
@@ -42,7 +108,6 @@
     "citation_html": "\n            <p>Lotfpour, Mehrab, Haoran Cui, Nolan Hagen, Milad Nasiri, Theodore Maranets, Yan Wang*, and Lei Cao*. &quot;Ultrafast quenching leads to nanograined gallium nitride containing superlattice-like multi-phase domains.&quot; Computational Materials Science 262 (2026): 114399.</p>\n            \n        ",
     "id": "publication-004",
     "title": "Ultrafast quenching leads to nanograined gallium nitride containing superlattice-like multi-phase domains",
-    "featured": false,
     "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AMlEppAAAAAJ&pagesize=100&citation_for_view=AMlEppAAAAAJ:1DsIQWDZLl8C",
     "scholar_title": "Ultrafast quenching leads to nanograined gallium nitride containing superlattice-like multi-phase domains",
     "scholar_checked": "2026-10-16"
@@ -126,7 +191,6 @@
     "citation_html": "\n            <p>Mitchell, Kellen, Aidan Shackleford, Sabinus Arthur, Chen Zhang, Evan Lim, Kurt Juarez, Erick Bandala et al., Yan Wang* (co-corresponding), &quot;Molten Embedded Writing of End-Use Thermoplastics for Engineering Applications.&quot; ACS Applied Materials &amp; Interfaces (2025).</p>\n            \n        ",
     "id": "publication-005",
     "title": "Molten Embedded Writing of End-Use Thermoplastics for Engineering Applications",
-    "featured": false,
     "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AMlEppAAAAAJ&pagesize=100&citation_for_view=AMlEppAAAAAJ:O0nohqN1r9EC",
     "scholar_title": "Molten Embedded Writing of End-Use Thermoplastics for Engineering Applications",
     "scholar_checked": "2026-10-16"
@@ -138,7 +202,6 @@
     "citation_html": "\n            <p>Ye, Zefang, Travis D. Frazer, Haoran Cui, Xun Jia, Feng He, Tengfei Ma, Stephen March et al., Yan Wang*, &quot;Coherent phonon flatband generated in GaAs/AlAs superlattices via layer-selective optical pumping.&quot; Nature Communications 16, no. 1 (2025): 8436.</p>\n            \n        ",
     "id": "publication-006",
     "title": "Coherent phonon flatband generated in GaAs/AlAs superlattices via layer-selective optical pumping",
-    "featured": false,
     "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AMlEppAAAAAJ&pagesize=100&citation_for_view=AMlEppAAAAAJ:kWvqk_afx_IC",
     "scholar_title": "Coherent phonon flatband generated in GaAs/AlAs superlattices via layer-selective optical pumping",
     "scholar_checked": "2026-10-16"
@@ -765,42 +828,6 @@
     "id": "publication-067",
     "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AMlEppAAAAAJ&pagesize=100&citation_for_view=AMlEppAAAAAJ:u5HHmVD_uO8C",
     "scholar_title": "Nonlinear thermal transport and negative differential thermal conductance in graphene nanoribbons",
-    "scholar_checked": "2026-10-16"
-  },
-  {
-    "id": "publication-160",
-    "category": "Preprints",
-    "category_id": "preprints",
-    "year": "2026",
-    "title": "Stacking-Engineered Thermal Transport and Phonon Filtering in Rhenium Disulfide",
-    "citation_html": "<p>Yongjian Zhou, Haoran Cui, Zefang Ye, Jung-Fu Lin, Yan Wang, Yaguo Wang. “Stacking-Engineered Thermal Transport and Phonon Filtering in Rhenium Disulfide.” <em>arXiv preprint arXiv:2602.15002</em>. 2026. <a href=\"https://arxiv.org/abs/2602.15002\">Read preprint ↗</a></p>",
-    "added_from_scholar": "2026-10-16",
-    "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AMlEppAAAAAJ&pagesize=100&citation_for_view=AMlEppAAAAAJ:ziOE8S1-AIUC",
-    "scholar_title": "Stacking-Engineered Thermal Transport and Phonon Filtering in Rhenium Disulfide",
-    "scholar_checked": "2026-10-16"
-  },
-  {
-    "id": "publication-166",
-    "category": "Preprints",
-    "category_id": "preprints",
-    "year": "2026",
-    "title": "Fundamental concepts of thermal phonon coherence",
-    "citation_html": "<p>Theodore Maranets, Haoran Cui, Milad Nasiri, Evan Doe, Yan Wang. “Fundamental concepts of thermal phonon coherence.” <em>arXiv preprint arXiv:2609.36270</em>. 2026. <a href=\"https://arxiv.org/abs/2609.36270\">Read preprint ↗</a></p>",
-    "added_from_scholar": "2026-10-16",
-    "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AMlEppAAAAAJ&pagesize=100&citation_for_view=AMlEppAAAAAJ:raTqNPD5sRQC",
-    "scholar_title": "Fundamental concepts of thermal phonon coherence",
-    "scholar_checked": "2026-10-16"
-  },
-  {
-    "id": "publication-171",
-    "category": "Preprints",
-    "category_id": "preprints",
-    "year": "2026",
-    "title": "Analyzing coherent phonon mode-conversion in gradient superlattices with atomistic wave-packet simulations",
-    "citation_html": "<p>Evan Wallace Doe, Theodore Maranets, Yan Wang. “Analyzing coherent phonon mode-conversion in gradient superlattices with atomistic wave-packet simulations.” <em>arXiv preprint arXiv:2603.13572</em>. 2026. <a href=\"https://arxiv.org/abs/2603.13572\">Read preprint ↗</a></p>",
-    "added_from_scholar": "2026-10-16",
-    "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AMlEppAAAAAJ&pagesize=100&citation_for_view=AMlEppAAAAAJ:VN7nJs4JPk0C",
-    "scholar_title": "Analyzing coherent phonon mode-conversion in gradient superlattices with atomistic wave-packet simulations",
     "scholar_checked": "2026-10-16"
   },
   {
