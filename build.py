@@ -2,14 +2,16 @@
 """Regenerate all five pages from content/*.json. Python 3; no packages required."""
 from pathlib import Path
 import json,re
-from html import escape as e
+from html import escape as e, unescape
 ROOT=Path(__file__).resolve().parent
 def load(n):return json.loads((ROOT/'content'/f'{n}.json').read_text())
 team,pubs,research,education=[load(n) for n in ['team','publications','research','education']]
 highlights=[p for p in pubs if p.get('featured')][:3]
 assert len({p['id'] for p in pubs})==len(pubs), 'Publication IDs must be unique'
 assert all(p.get('title') for p in highlights), 'Featured publications need titles'
-featured_people=[p for p in team if p.get('featured') and p.get('status','current')!='alumni'][:3]
+current_students=[p for p in team[1:] if p.get('status','current')=='current' and p.get('image')]
+featured_people=[team[0]]+current_students[:2]
+student_portraits=json.dumps([{k:p[k] for k in ['id','name','image','image_position'] if k in p} for p in current_students],ensure_ascii=False).replace('<','\\u003c')
 nav=[('index','Home'),('research','Research'),('team','Team'),('publications','Publications'),('education','Education')]
 def links(items):return ' '.join(f'<a class="text-link" href="{e(x["url"],quote=True)}">{e(x["label"])} <span aria-hidden="true">↗</span></a>' for x in items)
 def page(name,title,content):
@@ -18,7 +20,7 @@ def page(name,title,content):
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title)} | Nano Thermal Mechanical Engineering Laboratory</title>
 <meta name="description" content="{e(title)} — Yan Wang’s research group at the University of Nevada, Reno. Thermal transport, advanced manufacturing, and energy materials.">
-<meta name="theme-color" content="#003366"><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/site.css?v=alumni-20261207"><script src="assets/site.js" defer></script><noscript><style>@media(max-width:760px){{.header-inner{{flex-wrap:wrap;padding-block:15px}}nav{{display:flex;position:static;flex-wrap:wrap;gap:12px;width:100%;padding:0;box-shadow:none;border:0}}nav a{{padding:8px 0}}nav a[aria-current]:after{{bottom:0}}.menu-toggle{{display:none}}}}</style></noscript></head>
+<meta name="theme-color" content="#003366"><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/site.css?v=research-20261214"><script src="assets/site.js?v=20261214" defer></script><noscript><style>@media(max-width:760px){{.header-inner{{flex-wrap:wrap;padding-block:15px}}nav{{display:flex;position:static;flex-wrap:wrap;gap:12px;width:100%;padding:0;box-shadow:none;border:0}}nav a{{padding:8px 0}}nav a[aria-current]:after{{bottom:0}}.menu-toggle{{display:none}}}}</style></noscript></head>
 <body class="page-{name}"><a class="skip" href="#main">Skip to content</a>
 <div class="university"><div class="container"><span>UNIVERSITY OF NEVADA, RENO</span><span>Mechanical Engineering</span></div></div>
 <header class="header"><div class="container header-inner"><a class="brand" href="index.html"><img class="brand-logo" src="images/wang_logo_white.svg" alt="" width="56" height="56"><span>WANG RESEARCH GROUP<small>Nano Thermal Mechanical Engineering Laboratory</small></span></a><button class="menu-toggle" aria-expanded="false" aria-controls="navigation">Menu <span aria-hidden="true">☰</span></button><nav id="navigation" aria-label="Main navigation">{navigation}</nav></div></header>
@@ -35,7 +37,7 @@ home=f'''<section class="hero"><img class="hero-image" src="images/home.jpg" alt
 <section id="about" class="section container about"><div><p class="eyebrow">A closer look. A broader perspective.</p><h2>Understanding energy.<br>Engineering possibility.</h2></div><div><p class="large-copy">We study how thermal and mechanical processes shape the way energy moves, transforms, and can be put to work.</p><p>Led by Dr. Yan Wang, our group combines theoretical and computational approaches to investigate transport across length and time scales—with a focus on energy applications and advanced manufacturing.</p><a class="text-link" href="team.html">Get to know our laboratory ↗</a></div></section>
 <section class="research-band"><div class="container section">{heading('What we investigate','Research across scales.','research.html','All research')}<div class="areas">{area_html}</div></div></section>
 <section class="section container" id="publications">{heading('From the laboratory','Recent publications.','publications.html','Full publication record')}<div class="teasers">{highlight_html}</div></section>
-<section class="people-feature" id="team"><div class="container people-feature-inner"><div><p class="eyebrow">The people behind the science</p><h2>Curiosity is a<br>collaborative pursuit.</h2><p>Meet the researchers exploring thermal transport, materials, and energy at the University of Nevada, Reno.</p><a class="button" href="team.html">Meet our team ↗</a></div><div class="portrait-strip">{''.join(f'<a href="team.html#{p["id"]}" aria-label="Meet {e(p["name"])}"><img src="{p["image"]}" alt="{e(p["name"])}" style="object-position:{e(p.get("image_position","center 30%"))}" loading="lazy"></a>' for p in featured_people)}</div></div></section>
+<section class="people-feature" id="team"><div class="container people-feature-inner"><div><p class="eyebrow">The people behind the science</p><h2>Curiosity is a<br>collaborative pursuit.</h2><p>Meet the researchers exploring thermal transport, materials, and energy at the University of Nevada, Reno.</p><a class="button" href="team.html">Meet our team ↗</a></div><div class="portrait-strip" data-students="{e(student_portraits,quote=True)}">{''.join(f'<a href="team.html#{p["id"]}" aria-label="Meet {e(p["name"])}"><img src="{p["image"]}" alt="{e(p["name"])}" style="object-position:{e(p.get("image_position","center 30%"))}" loading="lazy"></a>' for p in featured_people)}</div></div></section>
 <section class="section container education-home" id="education"><p class="eyebrow">Teaching & mentorship</p><h2>The next generation<br>of engineering starts here.</h2><div><p>From heat transfer courses to undergraduate research and K–12 outreach, we connect scientific ideas with hands-on learning.</p><a class="text-link" href="education.html">Explore education & outreach ↗</a></div></section>'''
 page('index','Home',home)
 pi=team[0]
@@ -58,8 +60,23 @@ if alumni:
 page('team','Team',people)
 res=intro('Our research','From atoms to applications.','Thermal transport, light–matter interactions, and materials design—connected through theory and computation.')
 res+='<div class="container research-layout section"><aside class="topic-nav"><p class="eyebrow">Explore the research</p>'+''.join(f'<a href="#{r["id"]}"><span>0{i+1}</span> {e(r["title"].split(":")[0])}</a>' for i,r in enumerate(research))+'</aside><div>'
+pub_by_id={p['id']:p for p in pubs}
 for i,r in enumerate(research):
- body=r['body_html'];split=body.find('<h4>');description=body if split<0 else body[:split];extra='' if split<0 else '<details class="research-details"><summary>Related publications & highlights <span aria-hidden="true">+</span></summary>'+body[split:]+'</details>'
+ description=r['body_html']
+ related=[]
+ for pid in r.get('publication_ids',[]):
+  assert pid in pub_by_id, f'Unknown publication {pid} in {r["id"]}'
+  related.append(pub_by_id[pid])
+ related.sort(key=lambda p:int(p['year']),reverse=True)
+ groups=[]
+ for label,cats in [('Publications',{'journal-papers','conference-papers','books','preprints'}),('Presentations & research tools',{'talks','posters','tools'})]:
+  items=[]
+  for p in related:
+   if p['category_id'] not in cats:continue
+   title=p.get('title') or p.get('scholar_title') or unescape(re.sub('<[^>]+>','',p['citation_html'])).strip()
+   items.append(f'<li><span class="related-year">{e(p["year"])}</span> <a href="publications.html#{p["id"]}">{e(title)}</a>'+r.get('publication_highlights',{}).get(p['id'],'')+'</li>')
+  if items:groups.append('<h4>'+label+'</h4><ul class="related-publications">'+''.join(items)+'</ul>')
+ extra='<details class="research-details"><summary>Related publications & highlights <span aria-hidden="true">+</span></summary>'+r.get('highlights_html','')+''.join(groups)+'</details>' if groups else ''
  res+=f'<article class="research-topic" id="{r["id"]}"><p class="eyebrow">0{i+1} / {e(r["category"])}</p><h2>{e(r["title"])}</h2><div class="prose">{description}{extra}</div></article>'
 res+='</div></div>';page('research','Research',res)
 categories=list(dict.fromkeys((p['category_id'],p['category']) for p in pubs));years=sorted(set(p['year'] for p in pubs),reverse=True)

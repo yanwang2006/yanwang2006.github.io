@@ -69,6 +69,15 @@
     "thesis_url": ""
   },
   {
+    "id": "person-12",
+    "name": "Matthew Claassen",
+    "status": "alumni",
+    "degree": "M.S.",
+    "graduation_year": "2026",
+    "thesis_title": "Characterization of Lithium-ion Battery Fire Emissions",
+    "thesis_url": "https://archive.library.unr.edu/public/repositories/3/digital_objects/2102"
+  },
+  {
     "name": "Milad Nasiri",
     "role": "PhD Student",
     "image": "images/team/miladn.jpeg",

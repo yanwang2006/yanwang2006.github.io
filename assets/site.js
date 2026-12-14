@@ -21,3 +21,21 @@ if(search){
  document.querySelector('#reset').addEventListener('click',()=>{search.value='';category.value='';year.value='';filter();search.focus()});
  document.querySelectorAll('.publication-nav a').forEach(a=>a.addEventListener('click',()=>{search.value='';category.value='';year.value='';filter()}));
 }
+
+// Keep the PI portrait; sample two distinct current students on each page load.
+const portraitStrip=document.querySelector('.portrait-strip[data-students]');
+if(portraitStrip){
+ const students=JSON.parse(portraitStrip.dataset.students);
+ for(let i=students.length-1;i>0;i--){
+  const j=Math.floor(Math.random()*(i+1));
+  [students[i],students[j]]=[students[j],students[i]];
+ }
+ const portraits=students.slice(0,2).map(student=>{
+  const a=document.createElement('a'),img=document.createElement('img');
+  a.href=`team.html#${student.id}`;a.setAttribute('aria-label',`Meet ${student.name}`);
+  img.src=student.image;img.alt=student.name;img.loading='lazy';
+  img.style.objectPosition=student.image_position||'center 30%';
+  a.append(img);return a;
+ });
+ portraitStrip.replaceChildren(portraitStrip.firstElementChild,...portraits);
+}

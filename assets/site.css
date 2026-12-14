@@ -19,3 +19,6 @@
 .alumni-table tr:last-child>*{border-bottom:0}
 .alumni-table tbody tr:nth-child(even){background:#f6f8fa}
 @media(max-width:760px){.alumni-table th,.alumni-table td{padding:16px}.alumni-table td:last-child{min-width:260px}}
+
+.related-publications>li{margin-block:14px}
+.related-year{color:#566579;font-variant-numeric:tabular-nums;margin-right:6px}
